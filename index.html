@@ -16,56 +16,74 @@ body {
 header {
   background: #08783e;
   color: white;
-  padding: 45px 15px;
+  padding: 40px 15px;
 }
-h1 {
-  font-size: 30px;
-}
-main {
-  padding: 30px 20px;
-}
+h1 { font-size: 28px; }
+main { padding: 25px 15px; }
 .card {
   background: white;
   padding: 22px;
   margin: 15px auto;
-  max-width: 400px;
+  max-width: 420px;
   border-radius: 12px;
+  box-shadow: 0 2px 8px #00000012;
 }
 button {
   background: #08783e;
   color: white;
   border: none;
-  padding: 13px 25px;
+  padding: 13px 22px;
   border-radius: 7px;
   font-size: 16px;
 }
-footer {
-  padding: 20px;
-  color: #56705e;
-}
+footer { padding: 20px; color: #56705e; }
 </style>
 </head>
 <body>
+
 <header>
   <h1>AFRICA CONNECT AI 🌍</h1>
   <p>L'Afrique connectée, l'avenir partagé.</p>
 </header>
+
 <main>
   <h2>Bienvenue sur notre plateforme</h2>
   <p>Connectons les acteurs du commerce africain.</p>
+
+  <h2>Comment souhaitez-vous utiliser la plateforme ?</h2>
+
   <div class="card">
-    <h2>Je suis acheteur</h2>
-    <p>Trouvez les produits dont vous avez besoin.</p>
-    <button>Découvrir</button>
+    <h3>Je suis acheteur</h3>
+    <p>Recherchez des produits et trouvez des fournisseurs africains.</p>
+    <button onclick="choisirProfil('Acheteur')">Continuer</button>
   </div>
+
   <div class="card">
-    <h2>Je suis fournisseur</h2>
-    <p>Présentez vos produits et développez vos activités.</p>
-    <button>Rejoindre</button>
+    <h3>Je suis fournisseur</h3>
+    <p>Présentez vos produits et trouvez de nouveaux clients.</p>
+    <button onclick="choisirProfil('Fournisseur')">Continuer</button>
   </div>
+
+  <div class="card">
+    <h3>Je suis acheteur et fournisseur</h3>
+    <p>Recherchez des produits et proposez vos propres marchandises.</p>
+    <button onclick="choisirProfil('Acheteur et fournisseur')">Continuer</button>
+  </div>
+
+  <p id="message"></p>
 </main>
+
 <footer>
   AFRICA CONNECT AI — 2026
 </footer>
+
+<script>
+function choisirProfil(profil) {
+  document.getElementById("message").innerText =
+    "Vous avez choisi le profil : " + profil;
+}
+</script>
+
 </body>
 </html>
+
